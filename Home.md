@@ -1,1 +1,1 @@
-Welcome to the Rosalia wiki!
+Please see http://rosalia-tool.net for more details.
