@@ -1,1 +1,1 @@
-Please see http://rosalia-tool.net for more details.
+[obsolete]
