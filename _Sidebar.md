@@ -1,1 +1,1 @@
-* Getting Started
+* [Getting Started](https://github.com/rosaliafx/Rosalia/wiki/Getting-Started)
