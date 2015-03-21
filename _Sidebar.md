@@ -1,4 +1,5 @@
 * [Getting Started](https://github.com/rosaliafx/Rosalia/wiki/Getting-Started)
-* [Writing Tasks](https://github.com/rosaliafx/Rosalia/wiki/Writing-tasks)
-* [Running Tasks](https://github.com/rosaliafx/Rosalia/wiki/Running-tasks)
+* Writing Tasks
+    * [Creating a Workflow](https://github.com/rosaliafx/Rosalia/wiki/Creating-a-Workflow)
+* Running Tasks
     * [Rosalia.exe command line](https://github.com/rosaliafx/Rosalia/wiki/Rosalia.exe-command-line-reference)
