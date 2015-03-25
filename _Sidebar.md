@@ -1,6 +1,6 @@
-[Home](https://github.com/rosaliafx/Rosalia/wiki/Home)
+* [[Home]]
+* [Getting Started|Getting-Started]
 
-[Getting Started](https://github.com/rosaliafx/Rosalia/wiki/Getting-Started)
 * Writing Tasks
     * [Creating a Workflow](https://github.com/rosaliafx/Rosalia/wiki/Creating-a-Workflow)
 * Running Tasks
