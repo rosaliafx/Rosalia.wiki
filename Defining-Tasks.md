@@ -34,7 +34,7 @@ var fooTask = Task(
     });
 ```
 
-there is also an overload with `TaskContext`. Context is a special object that could be used by task for interaction with outer world (logging is a good example of such interaction):
+There is also an overload with `TaskContext`. Context is a special object that could be used for logging, getting environment info etc:
 
 ```C#
 var fooTask = Task(
