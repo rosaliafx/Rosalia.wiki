@@ -55,6 +55,7 @@ public class FooTask : AbstractTask
     protected override ITaskResult<Nothing> SafeExecute(TaskContext context)
     {
         context.Log.Info("Starting foo task...");
+        // do work or throw an exception here
         return Success;
     }
 }
