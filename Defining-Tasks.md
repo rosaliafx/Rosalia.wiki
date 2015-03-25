@@ -2,7 +2,7 @@
 
 ## Overview
 
-Once you have defined the [workflow](https://github.com/rosaliafx/Rosalia/wiki/Creating-a-Workflow), you can start definig the tasks, `Rosalia.Core.Api.Workflow` class has a bunch of methods for that. In general the signature of these methods looks like this:
+Once you have defined the [workflow](https://github.com/rosaliafx/Rosalia/wiki/Creating-a-Workflow), you can start definig the tasks, `Rosalia.Core.Api.Workflow` class has a bunch of registration methods that should be called in `RegisterTasks` method. In general the signature of registration methods looks like this:
 
 ```C#
 Task(TASK_ID, TASK_OBJECT, BEHAVIORS);
@@ -27,22 +27,28 @@ var fooTask = Task(TASK_ID, TASK_OBJECT, BEHAVIORS);
 The simplest kind of task is a task that performs some operation and does not return any result. Rosalia allows to register such tasks as a simple `Action`:
 
 ```C#
-var fooTask = Task(
-    "fooTask", 
-    () => {
-        // do work or throw an exception here
-    });
+protected override void RegisterTasks()
+{
+    var fooTask = Task(
+        "fooTask", 
+        () => {
+            // do work or throw an exception here
+        });
+}
 ```
 
 There is also an overload with `TaskContext`. Context is a special object that could be used for logging, getting environment info etc:
 
 ```C#
-var fooTask = Task(
-    "fooTask", 
-    context => {
-        context.Log.Info("Starting foo task...");
-        // do work or throw an exception here
-    });
+protected override void RegisterTasks()
+{
+    var fooTask = Task(
+        "fooTask", 
+        context => {
+            context.Log.Info("Starting foo task...");
+            // do work or throw an exception here
+        });
+}
 ```
 
 It's also possible to create a class encapsulating task logic:
