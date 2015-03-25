@@ -44,3 +44,18 @@ var fooTask = Task(
         // do work or throw an exception here
     });
 ```
+
+It's also possible to create a class encapsulating task logic:
+
+```C#
+using Rosalia.Core.Tasks;
+
+public class FooTask : AbstractTask 
+{
+    protected override ITaskResult<Nothing> SafeExecute(TaskContext context)
+    {
+        context.Log.Info("Starting foo task...");
+        return Success;
+    }
+}
+```
