@@ -22,7 +22,7 @@ Every overload of `Task` method returns a special `TaskFuture` object as a resul
 var fooTask = Task(TASK_ID, TASK_OBJECT, BEHAVIORS);
 ```
 
-## Tasks returning no result
+## Action Tasks
 
 The simplest kind of task is a task that performs some operation and does not return any result. Rosalia allows to register such tasks as a simple `Action`:
 
@@ -77,3 +77,7 @@ protected override void RegisterTasks()
         new FooTask());
 }
 ```
+
+## Result Tasks
+
+tbd
