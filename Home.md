@@ -35,4 +35,4 @@ var mainTask = Task(                  /*****************************************
     DependsOn(fooTask));              /* Add one more dependency manually */
 ```
 
-**[[Getting Started with Rosalia &rarr;|Getting Started]]**
+* **[[Getting Started with Rosalia &rarr;|Getting Started]]**
