@@ -19,6 +19,6 @@
 
   ![](https://raw.githubusercontent.com/wiki/rosaliafx/Rosalia/images/getting-started-debug.png)
 
-  Rosalia tool window should appear:
+  Once you click `Debug->Start New Instance`, the Rosalia tool window should appear:
 
   ![](https://raw.githubusercontent.com/wiki/rosaliafx/Rosalia/images/getting-started-result.png)
