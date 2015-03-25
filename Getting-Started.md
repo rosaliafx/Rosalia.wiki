@@ -26,3 +26,7 @@ You can run it with `Debug->Start New Instance`
 Once you click `Debug->Start New Instance`, the Rosalia tool window should appear:
 
 ![](https://raw.githubusercontent.com/wiki/rosaliafx/Rosalia/images/getting-started-result.png)
+
+##Step 4##
+Open `ManiWorkflow` class and replace content of `RegisterTasks` with your own task definition!
+
