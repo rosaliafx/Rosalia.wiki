@@ -1,7 +1,7 @@
 1. Create a new Class Library project in your solution and name it [MySolytionName].Build
 2. Install Rosalia NuGet package to that project. Make sure to set Pre-Release option
 
-  ```
+  ```PowerShell
   PM> Install-Package Rosalia -Pre
   ```
 
