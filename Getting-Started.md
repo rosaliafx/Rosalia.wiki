@@ -10,5 +10,9 @@
 
   ![](https://img.shields.io/nuget/vpre/Rosalia.svg)
 
+  Visual Studio will camplane about changing the project file, make sure you click `Reload` to apply the changes. As a result of this step, you should be able to see MainWorkflow in your project:
+
+  ![](https://raw.githubusercontent.com/wiki/rosaliafx/Rosalia/images/getting-started-nuget-installed.png)
+  
 3. The build project is ready to go! 
    You can run it with `Debug->Start New Instance`
