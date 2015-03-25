@@ -1,5 +1,7 @@
 *DRAFT*
 
+## Overview
+
 Once you have defined the [workflow](https://github.com/rosaliafx/Rosalia/wiki/Creating-a-Workflow), you can start definig the tasks, `Rosalia.Core.Api.Workflow` class has a bunch of methods for that. In general the signature of these methods looks like this:
 
 ```C#
@@ -18,4 +20,27 @@ Every overload of `Task` method returns a special `TaskFuture` object as a resul
 
 ```C#
 var fooTask = Task(TASK_ID, TASK_OBJECT, BEHAVIORS);
+```
+
+## Tasks returning no result
+
+The simplest kind of task is a task that performs some operation and does not return any result. Rosalia allows to register such tasks as a simple `Action`:
+
+```C#
+var fooTask = Task(
+    "fooTask", 
+    () => {
+        // do work or throw an exception here
+    });
+```
+
+there is also an overload with `TaskContext`. Context is a special object that could be used by task for interaction with outer world (logging is a good example of such interaction):
+
+```C#
+var fooTask = Task(
+    "fooTask", 
+    context => {
+        context.Log.Info("Starting foo task...");
+        // do work or throw an exception here
+    });
 ```
