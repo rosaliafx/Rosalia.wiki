@@ -60,3 +60,14 @@ public class FooTask : AbstractTask
     }
 }
 ```
+
+..and register an instance of that class:
+
+```C#
+protected override void RegisterTasks()
+{
+    var fooTask = Task(
+        "fooTask", 
+        new FooTask());
+}
+```
