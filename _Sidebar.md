@@ -2,7 +2,7 @@
 * [[Getting Started|Getting-Started]]
 
 **Writing Tasks**
-* [Creating a Workflow](https://github.com/rosaliafx/Rosalia/wiki/Creating-a-Workflow)
+* [[Creating a Workflow]]
 * [[Defining Tasks]]
 
 **Running Tasks**
