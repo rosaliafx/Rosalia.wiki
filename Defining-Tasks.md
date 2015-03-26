@@ -78,7 +78,7 @@ protected override void RegisterTasks()
 
 ## Result Tasks
 
-Some build tasks need to return data as a result of execution. For example, extracting version from source control, listing generated files and so on. Such tasks could be registered as s `Func`:
+Some build tasks need to return data as a result of execution. It could be version extracted from the source control, code quality counters, list of generated files or something like this. Such tasks could be registered as a `Func`:
 
 ```C#
 protected override void RegisterTasks()
