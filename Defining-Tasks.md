@@ -118,7 +118,7 @@ protected override void RegisterTasks()
 }
 ```
 
-Once the task registred, it's result [[value could be consumed by other tasks|Share State accross Tasks]].
+Once the task is registred, it's result value [[could be consumed by other tasks|Share State accross Tasks]].
 
 - **[[Share State accross Tasks &rarr;|Share State accross Tasks]]**
 - **[[Mastering Dependencies &rarr;|Mastering Dependencies]]**
