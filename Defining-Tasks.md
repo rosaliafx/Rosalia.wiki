@@ -117,3 +117,8 @@ protected override void RegisterTasks()
         new ExtractVersionTask());
 }
 ```
+
+Once the task registred, it's result [[value could be consumed by other tasks|Share State accross Tasks]].
+
+- **[[Share State accross Tasks &rarr;|Share State accross Tasks]]**
+- **[[Mastering Dependencies &rarr;|Mastering Dependencies]]**
