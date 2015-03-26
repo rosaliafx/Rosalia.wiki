@@ -79,6 +79,3 @@ protected override void RegisterTasks()
 ## Result Tasks
 
 tbd
-
----
-<img src="https://img.shields.io/badge/wiki%20status-draft-red.svg">
