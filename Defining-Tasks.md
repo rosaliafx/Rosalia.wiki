@@ -1,5 +1,3 @@
-<img style="float:right;" src="https://img.shields.io/badge/wiki%20status-draft-red.svg">
-
 ## Overview
 
 Once you have defined the [workflow](https://github.com/rosaliafx/Rosalia/wiki/Creating-a-Workflow), you can start definig the tasks, `Rosalia.Core.Api.Workflow` class has a bunch of registration methods that should be called in `RegisterTasks` method. In general the signature of registration methods looks like this:
@@ -81,3 +79,6 @@ protected override void RegisterTasks()
 ## Result Tasks
 
 tbd
+
+---
+<img src="https://img.shields.io/badge/wiki%20status-draft-red.svg">
