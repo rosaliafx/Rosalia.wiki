@@ -78,4 +78,42 @@ protected override void RegisterTasks()
 
 ## Result Tasks
 
-tbd
+Some build tasks need to return data as a result of execution. For example, extracting version from source control, listing generated files and so on. Such tasks could be registered as s `Func`:
+
+```C#
+protected override void RegisterTasks()
+{
+    var getVersionTask = Task(
+        "getVersion", 
+        context => {
+            context.Log("Extracting version from source control");
+            // ...
+            return "1.0.42".AsTaskResult();
+        });
+}
+```
+
+...or using separate task class:
+
+```C#
+using Rosalia.Core.Tasks;
+
+public class ExtractVersionTask : AbstractTask<string>
+{
+    protected override ITaskResult<string> SafeExecute(TaskContext context)
+    {
+        context.Log("Extracting version from source control");
+        // ...
+        return "1.0.42".AsTaskResult();
+    }
+}
+```
+
+```C#
+protected override void RegisterTasks()
+{
+    var getVersionTask = Task(
+        "getVersion", 
+        new ExtractVersionTask());
+}
+```
