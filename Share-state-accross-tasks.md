@@ -148,3 +148,5 @@ protected override void RegisterTasks()
         select new MainTask(value1, value2, /* ... */ valueN));
 }
 ```
+
+- **[[Mastering Dependencies &rarr;|Mastering Dependencies]]**
