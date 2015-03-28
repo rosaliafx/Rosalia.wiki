@@ -133,3 +133,18 @@ protected override void RegisterTasks()
         });
 }
 ```
+
+Here we see Linq working with two TaskFutures, but this approach can be extended to any amount of futures:
+
+```C#
+protected override void RegisterTasks()
+{
+    Task(
+        "mainTask", 
+        from value1 in task1
+        from value2 in task2
+        /* ... */
+        from valueN in taskN
+        select new MainTask(value1, value2, /* ... */ valueN));
+}
+```
