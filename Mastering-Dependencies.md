@@ -1,1 +1,41 @@
-tbd
+Rosalia uses the notion of dependencies between tasks. If task `A` depends on tasks `B` and `C` then it's required that both `B` and `C` executed successfully in order to execute `A`. There are two ways of declaring dependencies with Rosalia:
+
+## Automatic dependencies tracking
+
+Every time you use Linq for sharing task results, Rosalia tracks dependencies automatically. Let's look at the example from previous article:
+
+```C#
+protected override void RegisterTasks()
+{
+    var getVersionTask = Task(
+        "getVersion", 
+        () => {
+            // ...
+            return "v1.0.2".AsTaskResult();
+        });
+
+    var resolveAssemblyInfoTask = Task(
+        "resolveAssemblyInfo", 
+        context => {
+            IFile file = context.WorkDirectory["Src"]["CommonAssemblyInfo.cs"];
+            return file.AsTaskResult();
+        });
+
+    Task(
+        "generateCommonAssembyInfo", 
+        from version in getVersionTask                
+        from pathToFile in resolveAssemblyInfoTask    // <<--
+        select new GenerateAssemblyInfo(pathToFile)   
+        {
+            Attributes = 
+            {
+                _ => new AssemblyProductAttribute("MyProduct"),
+                _ => new AssemblyVersionAttribute(version),
+                _ => new AssemblyFileVersionAttribute(version)
+            }
+        });
+}
+```
+
+![Rosalia sample dependencies graph](https://github.com/rosaliafx/Rosalia/wiki/images/Mastering-Dependencies-Auto.png)
+ 
