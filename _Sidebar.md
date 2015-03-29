@@ -9,3 +9,16 @@
 
 **Running Tasks**
 * [Rosalia.exe command line](https://github.com/rosaliafx/Rosalia/wiki/Rosalia.exe-command-line-reference)
+
+**API**
+* [[FileSystem]]
+* [[TaskContext]]
+
+**Tasklib**
+* [[AssemblyInfo]]
+* [[Compression]]
+* [[Git]]
+* [[MsBuild]]
+* [[NuGet]]
+* [[Standard]]
+* [[Svn]]
