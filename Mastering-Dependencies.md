@@ -42,4 +42,21 @@ Dependencies graph for these tasks looks like this:
 ![Rosalia sample dependencies graph](https://github.com/rosaliafx/Rosalia/wiki/images/Mastering-Dependencies-Auto.png)
 
 `getVersion` and `resolveAssemblyInfo` are independed so they placed on the same layer and could be executed simultaneously. `generateCommonAssembyInfo`, on the other hand, depends on both `getVersion` and `resolveAssemblyInfo` so it will be executed as soon as these two dependencies complete.
+
+## Manual dependencies declaration
+
+It is possible to declare dependencies manually, using `DependsOn` behavior. `DependsOn` is a method of `Rosalia.Core.Api.Workflow` class that accept task future as an argument and returns `ITaskBehavior` that you can pass to dependant task declaration:
+
+```C#
+protected override void RegisterTasks()
+{
+   var taskA = Task("A", /**/);
+
+   var taskB = Task(
+       "B",
+       new MyTask(),
+       DependsOn(taskA)); // <--
+}
+```
+
  
