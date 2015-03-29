@@ -61,7 +61,7 @@ protected override void RegisterTasks()
 
 Dependencies graph for these declaration:
 
-![Rosalia sample dependencies graph](https://github.com/rosaliafx/Rosalia/wiki/images/Mastering-Dependencies-Manual.png)
+![Rosalia manual dependencies graph](https://github.com/rosaliafx/Rosalia/wiki/images/Mastering-Dependencies-Manual.png)
 
 
  
