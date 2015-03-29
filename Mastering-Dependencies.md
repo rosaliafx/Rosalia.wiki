@@ -37,5 +37,7 @@ protected override void RegisterTasks()
 }
 ```
 
+Dependencies graph for these tasks looks like this:
+
 ![Rosalia sample dependencies graph](https://github.com/rosaliafx/Rosalia/wiki/images/Mastering-Dependencies-Auto.png)
  
