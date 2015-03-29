@@ -63,5 +63,24 @@ Dependencies graph for these declaration:
 
 ![Rosalia manual dependencies graph](https://github.com/rosaliafx/Rosalia/wiki/images/Mastering-Dependencies-Manual.png)
 
+It is possible to mix Automatic and Manual declaratios:
 
- 
+```C#
+Task(
+    "generateCommonAssembyInfo", 
+
+    from version in getVersionTask                
+    from pathToFile in resolveAssemblyInfoTask
+    select new GenerateAssemblyInfo(pathToFile)   
+    {
+        Attributes = 
+        {
+            _ => new AssemblyProductAttribute("MyProduct"),
+            _ => new AssemblyVersionAttribute(version),
+            _ => new AssemblyFileVersionAttribute(version)
+        }
+    },
+
+    DependsOn(clearArtifacts),  // <--
+    DependsOn(someOtherTask));  // <--
+```
