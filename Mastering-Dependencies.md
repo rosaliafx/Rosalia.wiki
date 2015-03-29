@@ -24,7 +24,7 @@ protected override void RegisterTasks()
     Task(
         "generateCommonAssembyInfo", 
         from version in getVersionTask                
-        from pathToFile in resolveAssemblyInfoTask    // <<--
+        from pathToFile in resolveAssemblyInfoTask
         select new GenerateAssemblyInfo(pathToFile)   
         {
             Attributes = 
@@ -40,4 +40,6 @@ protected override void RegisterTasks()
 Dependencies graph for these tasks looks like this:
 
 ![Rosalia sample dependencies graph](https://github.com/rosaliafx/Rosalia/wiki/images/Mastering-Dependencies-Auto.png)
+
+`getVersion` and `resolveAssemblyInfo` are independed so they placed on the same layer and could be executed simultaneously. `generateCommonAssembyInfo`, on the other hand, depends on both `getVersion` and `resolveAssemblyInfo` so it will be executed as soon as these two dependencies complete.
  
