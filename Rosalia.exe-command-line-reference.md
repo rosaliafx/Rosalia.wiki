@@ -17,16 +17,16 @@ If the second option is chosen, Rosalia will build workflow project in order to 
 
 ### OPTIONS
 
-Option              | Usage            | Description
---------------------|------------------|--------------------------
-`/nl`<br/>`/nologo`     |&nbsp;            | do not show Rosalia logo
-`/h`<br/>`/help`        |&nbsp;            | display help message
-`/p`<br/>`/prop`        |/p:Version=1.0    | pass property value to workflow
-`/hl`<br/>`/hold`       |&nbsp;            | do not close the console after execution (helpful for debugging)
-`/w`<br/>`/workflow`    |/w=MyWorkflow     | a filter to be used if multiple workflows defined in the target assembly
+Option              | Description
+--------------------|--------------------------
+`/nl`<br/>`/nologo` | do not show Rosalia logo
+`/h`<br/>`/help`    | display help message
+`/p`<br/>`/prop`    | pass property value to workflow <pre><code>/p:Version=1.0</code></pre>
+`/hl`<br/>`/hold`   | do not close the console after execution (helpful for debugging)
+`/w`<br/>`/workflow`| a filter to be used if multiple workflows defined in the target assembly <pre><code>/w=MyWorkflow</code></pre>
 `/wd`<br/>`/workDirectory` |/wd=C:\Build   | set work directory
-`/workflowBuildOutput`|/workflowBuildOutput=C:\Build\bin | set the path to build project output (by default is `bin/Dibug`). Only suitable if input file is csproj
-`/workflowBuildConfiguration`|/workflowBuildConfiguration=Release | set build project Configuration (by default is `Debug`). Only suitable if input file is csproj
+`/workflowBuildOutput`|set the path to build project output (by default is `bin/Dibug`). Only suitable if input file is csproj <pre><code>/workflowBuildOutput=C:\Build\bin</code></pre>
+`/workflowBuildConfiguration`| set build project Configuration (by default is `Debug`). Only suitable if input file is csproj <pre><code>/workflowBuildConfiguration=Release</code></pre>
 
 
 
