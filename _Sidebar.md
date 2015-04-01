@@ -9,6 +9,7 @@
 * [[Defining Tasks]]
 * [[Share State accross Tasks]]
 * [[Mastering Dependencies]]
+* [[Using result transformers]]
 * [[Using Subflows to organize tasks]]
 * [[Tasks Preconditions]]
 
