@@ -25,7 +25,7 @@ var formatVersionTask = Task(
     select string.Format("1.0.{0}.0", svnVersion.Max.Number).AsTaskResult());
 ```
 
-It will work, but the code is too verbose and we have a redundant task. As an alternative, We can use result transformation:
+It will work, but the code is too verbose and we have a redundant task. As an alternative, We can use `TransformWith` helper, that accepts a transformation delegate and wraps original task with transformation logic:
 
 ```C#
 ITaskFuture<string> getVersionTask = Task(
@@ -33,5 +33,6 @@ ITaskFuture<string> getVersionTask = Task(
     new SvnVersionTask
     {
         /* ... */
-    }.TransformWith(svnVersion => string.Format("1.0.{0}.0", svnVersion.Max.Number)));
+    }.TransformWith(svnVersion => 
+        string.Format("1.0.{0}.0", svnVersion.Max.Number)));
 ```
