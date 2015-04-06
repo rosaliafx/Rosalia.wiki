@@ -8,7 +8,7 @@ var fooTask = Task(
     new MyTask().WithPrecondition(predicate));
 ```
 
-The task will be executed only if `predicate` is `true`. Optionally you can pass the second parameter that will be used as a task result value:
+The task will be executed only if `predicate` is `true`. Optionally you can pass the second parameter that will be used as a task result value (when the task is skipped):
 
 ```C#
 var predicate = true;
