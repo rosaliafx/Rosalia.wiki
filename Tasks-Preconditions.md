@@ -1,4 +1,4 @@
-Preconditions allow to skip task execution at a certain case. `WithPrecondition` helper accepts a predicate to check the condition. 
+Preconditions allow to skip task execution at a certain case. Use `WithPrecondition` helper to configure a predicate to check the condition:
 
 ```C#
 var predicate = true;
