@@ -150,7 +150,7 @@ public class DefaultWorkflow : Workflow
 }
 ```
 
-### 3. Reuse block of tasks
+### 3. Reuse a block of tasks
 
 `Baz` subflow from the previous example can be added to the main workflow multiple times with different arguments:
 
