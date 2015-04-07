@@ -152,7 +152,7 @@ public class DefaultWorkflow : Workflow
 
 ### 3. Reuse block of tasks
 
-`Baz` subflow from previous example can be added to the main workflow multiple times with different arguments:
+`Baz` subflow from the previous example can be added to the main workflow multiple times with different arguments:
 
 ```C#
 public class DefaultWorkflow : Workflow 
@@ -178,3 +178,5 @@ public class DefaultWorkflow : Workflow
     }
 }
 ```
+
+In this way we reused tasks from `Baz` subflow providing different input arguments.
