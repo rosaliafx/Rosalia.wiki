@@ -1,6 +1,10 @@
 Using subflows is a way to organize complicated build processes by splitting it into smaller parts. Subflow is a class inherited from `Rosalia.Core.Api.Subflow`, it has `RegisterTasks` and all the rest registration methods just like `Workflow`.
 
-There are three major reasons to use Subflows. First is - **a big amount of tasks in a single Workflow**. Here we can seen N + M tasks that logically belong to two groups:
+There are three major reasons why Subflows may be useful:
+
+### 1. Reduce amount of tasks in the workflow
+
+Here we can see N + M tasks that logically belong to two groups:
 
 ```C#
 using Rosalia.Core.Api;
@@ -59,7 +63,9 @@ public class DefaultWorkflow : Workflow
 }
 ```
 
-Second reason is **duplication of the same dependencies accross many tasks**. Assume we have a workflow like this:
+### 2. Reduce dependencies duplication 
+
+Assume we have a workflow like this:
 
 ```C#
 using Rosalia.Core.Api;
@@ -140,6 +146,35 @@ public class DefaultWorkflow : Workflow
             from parent1Value in parent1
             from parent2Value in parent2
             select new Baz(parent1Value, parent2Value).AsTask());
+    }
+}
+```
+
+### 3. Reuse block of tasks
+
+`Baz` subflow from previous example can be added to the main workflow multiple times with different arguments:
+
+```C#
+public class DefaultWorkflow : Workflow 
+{
+    protected override void RegisterTasks()
+    {
+        var parent1 = Task(/*...*/);
+        var parent2 = Task(/*...*/);
+        var parent3 = Task(/*...*/);
+        var parent4 = Task(/*...*/);
+        
+        var bazTasks1 = Task(
+            "baz",
+            from parent1Value in parent1
+            from parent2Value in parent2
+            select new Baz(parent1Value, parent2Value).AsTask());
+
+        var bazTasks2 = Task(
+            "baz",
+            from parent3Value in parent3
+            from parent4Value in parent4
+            select new Baz(parent3Value, parent4Value).AsTask());
     }
 }
 ```
