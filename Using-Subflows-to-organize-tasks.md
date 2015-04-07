@@ -179,4 +179,4 @@ public class DefaultWorkflow : Workflow
 }
 ```
 
-In this way we reused tasks from `Baz` subflow providing different input arguments.
+In this way we reused tasks from `Baz` subflow providing different input parameters.
