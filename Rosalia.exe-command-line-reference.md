@@ -10,10 +10,10 @@ Rosalia.exe [OPTIONS] [INPUT_FILE]
 
 `INPUT_FILE` could be:
 
-  * path to compiled dll that contains a workflow;
-  * path to a csproj file for a project that contains a workflow.
+  1. path to compiled dll that contains a workflow;
+  2. path to a csproj file for a project that contains a workflow.
 
-If the second option is chosen, Rosalia will build workflow project in order to run the primary workflow.
+The first case suits well for development stage, because when you do `Debug->Start New Instance` on build project Visual Studio builds the code for you and creates output dll. The second option is useful when you run build from external script file or on Continuous Integration server. If the second option is chosen, Rosalia will build workflow project in order to run the primary workflow.
 
 ### OPTIONS
 
