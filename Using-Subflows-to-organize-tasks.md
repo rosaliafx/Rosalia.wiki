@@ -1,6 +1,6 @@
 Using subflows is a way to organize complicated build processes by splitting it into smaller parts. Subflow is a class inherited from `Rosalia.Core.Api.Subflow`, it has `RegisterTasks` and all the rest registration methods just like `Workflow`.
 
-There are three major reasons to use Subflows. First is - **a big amount of tasks in a single Workflow**. Here we can seen N + M tasks that logically belongs to two groups:
+There are three major reasons to use Subflows. First is - **a big amount of tasks in a single Workflow**. Here we can seen N + M tasks that logically belong to two groups:
 
 ```C#
 using Rosalia.Core.Api;
