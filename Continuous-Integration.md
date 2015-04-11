@@ -18,4 +18,5 @@ Once you have Rosalia.exe you can run the build with command:
 
 Note that you pass a path to a csproj file, not to a dll. This will force Rosalia to build the process itself first and then run it.
 
-
+- **[[Travis CI &rarr;|Travis CI]]**
+- **[[Team City &rarr;|Team City]]**
