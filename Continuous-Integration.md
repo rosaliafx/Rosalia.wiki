@@ -1,0 +1,13 @@
+Running Rosalia on CI sever usually takes 2 steps:
+
+### Step 1: obtaining Rosalia CLI
+
+You normally would not store Rosalia.exe in the source control, so in order to run the build it is necessary to get Rosalia CLI and dependecies. The easiest way to do it is using nuget:
+
+    NuGet.exe install Rosalia -Prerelease -ExcludeVersion -OutputDirectory "tools"
+
+### Step 2: running the build
+
+Once you have Rosalia.exe you can run the build with command:
+
+    tools\Rosalia\Rosalia.exe Src\MySolution.Build.csproj
