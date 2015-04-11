@@ -6,6 +6,8 @@ You normally would not store Rosalia.exe in the source control, so in order to r
 
     NuGet.exe install Rosalia -Prerelease -ExcludeVersion -OutputDirectory "../tools"
 
+`-ExcludeVersion` flag ensures that version number will not be added to the Rosalia package directory, so the path to Rosalia.exe will be the same for any version. `-OutputDirectory` specifies the path for package installation. NuGet will create the directory if it does not exist.
+
 ### Step 2: running the build
 
 Once you have Rosalia.exe you can run the build with command:
