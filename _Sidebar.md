@@ -12,6 +12,7 @@
 * [[Using result transformers]]
 * [[Using Subflows to organize tasks]]
 * [[Tasks Preconditions]]
+* [[Recovering failure results]]
 
 **Running Tasks**
 * [Rosalia.exe command line](https://github.com/rosaliafx/Rosalia/wiki/Rosalia.exe-command-line-reference)
