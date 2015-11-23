@@ -38,4 +38,28 @@ protected override void RegisterTasks()
 }
 ```
 
-The value of `"1.0.0.0"` will be used in case of failure.
+The value of `"1.0.0.0"` will be used in case of failure. A func can be used instead of concrete value, it could be useful if you have some calculation and want to prevent it from unnesecary evaluation:
+
+```C#
+public string Version { get; set; } // passed from Rosalia CLI
+
+protected override void RegisterTasks()
+{
+    ITaskFuture<string> getVersionTask = Task(
+        "svnVersion",
+        new SvnVersionTask
+        {
+            /* ... */
+        }
+        .TransformWith(svnVersion => 
+            string.Format("1.0.{0}.0", svnVersion.Max.Number))
+        .WithPrecondition(
+            string.IsNullOrEmpty(Version),  
+            Version)
+        .RecoverWith(() => {
+            // some logic here 
+            // we want this logic to run only in failure cases, not always
+            return "1.0.0.0"
+        }));          // <---
+}
+```
