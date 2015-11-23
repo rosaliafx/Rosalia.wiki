@@ -34,4 +34,5 @@ ITaskFuture<Nothing> = Task(
             _ => new AssemblyVersionAttribute("1.0.0.0"),
             _ => new AssemblyFileVersionAttribute("1.0.0.0")
         }
-    });```
+    });
+```
