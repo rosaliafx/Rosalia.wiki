@@ -1,12 +1,10 @@
-## AssemblyInfo TaskLib ##
+AssemblyInfo package has a single task `GenerateAssemblyInfo` that generates `AssemblyInfo.cs` file for your solution.
 
 NuGet install (**Make sure to set Pre-Release option**):
 
 ```Shell
 PM> Install-Package Rosalia.TaskLib.AssemblyInfo -Pre
 ```
-
-AssemblyInfo package has a single task `GenerateAssemblyInfo` that generates `AssemblyInfo.cs` file for your solution.
 
 ### Task: GenerateAssemblyInfo ###
 
