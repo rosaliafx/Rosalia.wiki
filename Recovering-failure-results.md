@@ -1,0 +1,1 @@
+If one of the tasks fails during the workflow execution it cause the whole workflow to fail. If you want to prevent it for a particular task, you can use `RecoverWithHelper`
