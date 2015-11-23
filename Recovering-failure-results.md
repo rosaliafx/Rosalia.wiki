@@ -56,10 +56,11 @@ protected override void RegisterTasks()
         .WithPrecondition(
             string.IsNullOrEmpty(Version),  
             Version)
-        .RecoverWith(() => {
-            // some logic here 
-            // we want this logic to run only in failure cases, not always
-            return "1.0.0.0"
-        }));          // <---
+        .RecoverWith(() => {                        // <---
+            // some logic here                         <---
+            // we want this logic to run               <---
+            // only in failure cases, not always       <---
+            return "1.0.0.0";                       // <---
+        }));          
 }
 ```
