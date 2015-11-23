@@ -1,4 +1,4 @@
-Let's assume we have a task **A** that produce a value and task **B** that wants to consume this value. To be more specific, let's say the task **A** extracts version from source control and task B uses this version to generate `CommonAssemblyInfo.cs` file. Task **A** can be registered like this:
+Let's assume we have a task **A** that produces a value and task **B** that wants to consume this value. To be more specific, let's say the task **A** extracts version from source control and task **B** uses this version to generate `CommonAssemblyInfo.cs` file. Task **A** can be registered like this:
 
 ```C#
 protected override void RegisterTasks()
@@ -94,7 +94,7 @@ Let's create another task for defining `pathToFile`:
     var resolveAssemblyInfoTask = Task(
         "resolveAssemblyInfo", 
         context => {
-            IFile file = context.WorkDirectory["Src"]["CommonAssemblyInfo.cs"];
+            IFile file = context.WorkDirectory/"Src"/"CommonAssemblyInfo.cs";
             return file.AsTaskResult();
         });
 ```
@@ -114,7 +114,7 @@ protected override void RegisterTasks()
     var resolveAssemblyInfoTask = Task(
         "resolveAssemblyInfo", 
         context => {
-            IFile file = context.WorkDirectory["Src"]["CommonAssemblyInfo.cs"];
+            IFile file = context.WorkDirectory/"Src"/"CommonAssemblyInfo.cs";
             return file.AsTaskResult();
         });
 
