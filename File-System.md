@@ -29,7 +29,33 @@ IFile solutionFile = src/"MyProject.sln";
 
 #### IFile members ####
 
-todo
+##### `AbsolutePath` #####
+
+Gets file "absolute" path. It is the path the file was originaly created with:
+
+```C#
+IFile solutionFile = "C:/Projects/MyProject.sln";
+
+string path = solutionFile.AbsolutePath; // path is C:/Projects/MyProject.sln
+```
+
+...or the path derived from parent directory:
+
+```C#
+IDirectory src = "C:/Projects/MyProject"
+IFile solutionFile = src/"MyProject.sln";
+
+string path = solutionFile.AbsolutePath; // path is C:/Projects/MyProject/MyProject.sln
+```
+
+There is an implicit to `string` conversion operation that returns `AbsolutePath` so the call to this property could be omited:
+
+```C#
+IFile solutionFile = "C:/Projects/MyProject.sln";
+
+// implicit conversion
+string path = solutionFile; // path is C:/Projects/MyProject.sln
+```
 
 #### IDirectory members ####
 
