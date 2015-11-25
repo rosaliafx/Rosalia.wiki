@@ -4,4 +4,13 @@ Working with files is a common task for a typical build script. That's why Rosal
 
 Two classes, `IFile` and `IDirectory` forms the core or Rosalias' FS library. They intended to incapsulate information for a file or a directory respectively.
 
+#### Getting started ####
+
+Both `IFile` and `IDirectory` could be instantiated by implicit conversion from string representing the path:
+
+```C#
+IDirectory src = "C:/Projects/MyProject/Src";
+IFile solutionFile = "C:/Projects/MyProject/Src/MyProject.sln"
+```
+
 **work on this page is on progress**
