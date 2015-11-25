@@ -10,7 +10,14 @@ Both `IFile` and `IDirectory` could be instantiated by implicit conversion from 
 
 ```C#
 IDirectory src = "C:/Projects/MyProject/Src";
-IFile solutionFile = "C:/Projects/MyProject/Src/MyProject.sln"
+IFile solutionFile = "C:/Projects/MyProject/Src/MyProject.sln";
+```
+
+but for a build script the WorkDirectory is usualy a root of all File System items:
+
+```C#
+IDirectory src = WorkDirectory/"Src";
+IFile solutionFile = WorkDirectory/"Src"/"MyProject.sln";
 ```
 
 **work on this page is on progress**
