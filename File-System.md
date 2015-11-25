@@ -20,4 +20,11 @@ IDirectory src = WorkDirectory/"Src";
 IFile solutionFile = WorkDirectory/"Src"/"MyProject.sln";
 ```
 
+as you can see, `IFile` and `IDirectory` could be accessed via "/" operator from parent `IDirectory`:
+
+```C#
+IDirectory src = WorkDirectory/"Src";
+IFile solutionFile = src/"MyProject.sln";
+```
+
 **work on this page is on progress**
