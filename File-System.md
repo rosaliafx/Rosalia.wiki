@@ -27,4 +27,12 @@ IDirectory src = WorkDirectory/"Src";
 IFile solutionFile = src/"MyProject.sln";
 ```
 
+#### IFile members ####
+
+todo
+
+#### IDirectory members ####
+
+todo 
+
 **work on this page is on progress**
