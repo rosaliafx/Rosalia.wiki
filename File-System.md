@@ -121,6 +121,10 @@ Gets an object of type `ExtensionInfo` that encapsulates information about file 
 
 Gets size of the file in bytes.
 
+##### `Directory` #####
+
+Gets parent directory object (`IDirectory`)
+
 ##### `EnsureExists()` #####
 
 Creates file (and it's parent directory) if it does not exist.
@@ -132,10 +136,6 @@ IFile dataFile = "C:/Projects/data.txt";
 // directory and empty data.txt file:
 dataFile.EnsureExists(); 
 ```
-
-##### `Directory` #####
-
-Gets parent directory object (`IDirectory`)
 
 #### IDirectory members ####
 
