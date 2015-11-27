@@ -137,6 +137,10 @@ IFile dataFile = "C:/Projects/data.txt";
 dataFile.EnsureExists(); 
 ```
 
+##### `Delete()` #####
+
+Deletes the file.
+
 #### IDirectory members ####
 
 todo 
