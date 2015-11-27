@@ -64,7 +64,7 @@ Gets the flag indicating whether the file exists.
 ```C#
 IFile solutionFile = "C:/Projects/MyProject.sln";
 
-string solutionFileExists = solutionFile.Exists;
+bool solutionFileExists = solutionFile.Exists;
 ```
 
 ##### `Name` #####
