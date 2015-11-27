@@ -57,6 +57,26 @@ IFile solutionFile = "C:/Projects/MyProject.sln";
 string path = solutionFile; // path is C:/Projects/MyProject.sln
 ```
 
+##### `Exists` #####
+
+Gets the flag indicating whether the file exists.
+
+```C#
+IFile solutionFile = "C:/Projects/MyProject.sln";
+
+string solutionFileExists = solutionFile.Exists;
+```
+
+##### `Name` #####
+
+Gets file name with extension without preceding path.
+
+```C#
+IFile solutionFile = "C:/Projects/MyProject.sln";
+
+string fileName = solutionFile.Name; // MyProject.sln
+```
+
 #### IDirectory members ####
 
 todo 
