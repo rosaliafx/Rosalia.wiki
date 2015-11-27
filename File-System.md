@@ -102,7 +102,7 @@ using(var reader = new StreamReader(dataFile.ReadStream))
 
 ##### `WriteStream` #####
 
-Gets file reading stream.
+Gets file writing stream.
 
 ```C#
 IFile dataFile = "C:/Projects/data.txt";
