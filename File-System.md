@@ -77,6 +77,15 @@ IFile solutionFile = "C:/Projects/MyProject.sln";
 string fileName = solutionFile.Name; // MyProject.sln
 ```
 
+##### `NameWithoutExtension` #####
+
+Gets file name without extension.
+
+```C#
+IFile solutionFile = "C:/Projects/MyProject.sln";
+
+string fileName = solutionFile.NameWithoutExtension; // MyProject
+```
 #### IDirectory members ####
 
 todo 
