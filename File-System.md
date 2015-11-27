@@ -117,6 +117,14 @@ using (var writer = new StreamWriter(dataFile.WriteStream))
 
 Gets an object of type `ExtensionInfo` that encapsulates information about file extension.
 
+##### `Length` #####
+
+Gets size of the file in bytes.
+
+##### `Directory` #####
+
+Gets parent directory object (`IDirectory`)
+
 #### IDirectory members ####
 
 todo 
