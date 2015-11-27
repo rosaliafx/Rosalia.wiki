@@ -113,6 +113,10 @@ using (var writer = new StreamWriter(dataFile.WriteStream))
 }
 ```
 
+##### `Extension` #####
+
+Gets an object of type `ExtensionInfo` that encapsulates information about file extension.
+
 #### IDirectory members ####
 
 todo 
