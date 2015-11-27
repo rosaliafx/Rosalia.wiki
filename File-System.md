@@ -86,6 +86,33 @@ IFile solutionFile = "C:/Projects/MyProject.sln";
 
 string fileName = solutionFile.NameWithoutExtension; // MyProject
 ```
+
+##### `ReadStream` #####
+
+Gets file reading stream.
+
+```C#
+IFile dataFile = "C:/Projects/data.txt";
+
+using(var reader = new StreamReader(dataFile.ReadStream))
+{
+    // reading data
+}
+```
+
+##### `WriteStream` #####
+
+Gets file reading stream.
+
+```C#
+IFile dataFile = "C:/Projects/data.txt";
+
+using (var writer = new StreamWriter(dataFile.WriteStream))
+{
+    // writing data
+}
+```
+
 #### IDirectory members ####
 
 todo 
