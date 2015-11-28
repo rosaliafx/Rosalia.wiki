@@ -141,6 +141,17 @@ dataFile.EnsureExists();
 
 Deletes the file.
 
+##### `GetRelativePath(IDirectory directory)` #####
+
+Calclulates relative path from provided `directory` to current file.
+
+```C#
+IFile file = "C:/A/B/file.txt";
+IDirectory dir = "C:/A/D";
+
+string relativeFilePath = file.GetRelativePath(dir); // "../B/file.txt"
+```
+
 #### IDirectory members ####
 
 todo 
