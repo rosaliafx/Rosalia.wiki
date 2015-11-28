@@ -27,6 +27,8 @@ IDirectory src = WorkDirectory/"Src";
 IFile solutionFile = src/"MyProject.sln";
 ```
 
+--------
+
 #### IFile members ####
 
 ##### `AbsolutePath` #####
@@ -152,8 +154,86 @@ IDirectory dir = "C:/A/D";
 string relativeFilePath = file.GetRelativePath(dir); // "../B/file.txt"
 ```
 
+--------
+
 #### IDirectory members ####
 
-todo 
+##### `AbsolutePath` #####
+
+Gets directory "absolute" path. It is the path the directory was originaly created with:
+
+```C#
+IFile projectsDir = "C:/Projects";
+
+string path = projectDir.AbsolutePath; // path is C:/Projects
+```
+
+...or the path derived from parent directory:
+
+```C#
+IDirectory myProjectsDir = "C:/Projects/MyProject"
+IDirectory src = myProjectsDir/"Src";
+
+string path = src.AbsolutePath; // path is C:/Projects/MyProject/Src
+```
+
+There is an implicit to `string` conversion operation that returns `AbsolutePath` so the call to this property could be omited:
+
+```C#
+IDirectory myProjectsDir = "C:/Projects/MyProject"
+IDirectory src = myProjectsDir/"Src";
+
+string path = src; // path is C:/Projects/MyProject/Src
+```
+
+##### `Exists` #####
+
+Gets the flag indicating whether the directory exists.
+
+```C#
+IFile artifacts = "C:/Projects/MyProject/Artifacts";
+
+bool artifactsExists = artifacts.Exists;
+```
+
+##### `Name` #####
+
+Gets directory name without preceding path.
+
+```C#
+IFile artifacts = "C:/Projects/MyProject/Artifacts";
+
+string dirName = artifacts.Name; // "Artifacts"
+```
+
+##### `Directory` #####
+
+Gets parent directory object (`IDirectory`)
+
+##### `EnsureExists()` #####
+
+Creates the directory if it does not exist.
+
+```C#
+IFile artifacts = "C:/Projects/MyProject/Artifacts";
+
+// creates C:/Projects/MyProject/Artifacts (if it does not exist) directory
+artifacts.EnsureExists(); 
+```
+
+##### `Delete()` #####
+
+Deletes the directory.
+
+##### `GetRelativePath(IDirectory directory)` #####
+
+Calclulates relative path from provided `directory` to the current directory.
+
+```C#
+IFile file = "C:/A/B/file.txt";
+IDirectory dir = "C:/A/D";
+
+string relativeFilePath = file.GetRelativePath(dir); // "../B/file.txt"
+```
 
 **work on this page is on progress**
