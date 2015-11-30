@@ -27,11 +27,4 @@ IDirectory src = WorkDirectory/"Src";
 IFile solutionFile = src/"MyProject.sln";
 ```
 
---------
-
-
---------
-
-
-
 **work on this page is on progress**
