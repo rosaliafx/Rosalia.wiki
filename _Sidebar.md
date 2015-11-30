@@ -23,6 +23,9 @@
 
 **API**
 * [[File System]]
+  * [[IFile]]
+  * [[IDirectory]]
+  * [[FileList]]
 * [[TaskContext]]
 
 **Tasklib**
