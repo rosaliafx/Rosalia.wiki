@@ -125,7 +125,7 @@ Gets size of the file in bytes.
 
 ##### `Directory` #####
 
-Gets parent directory object (`IDirectory`)
+Gets parent directory object (`IDirectory`) of the file.
 
 ##### `EnsureExists()` #####
 
@@ -206,9 +206,9 @@ IFile artifacts = "C:/Projects/MyProject/Artifacts";
 string dirName = artifacts.Name; // "Artifacts"
 ```
 
-##### `Directory` #####
+##### `Parent` #####
 
-Gets parent directory object (`IDirectory`)
+Gets parent directory object (`IDirectory`).
 
 ##### `EnsureExists()` #####
 
@@ -234,6 +234,30 @@ IFile file = "C:/A/B/file.txt";
 IDirectory dir = "C:/A/D";
 
 string relativeFilePath = file.GetRelativePath(dir); // "../B/file.txt"
+```
+
+##### `GetDirectory(string name)` #####
+
+Gets a `IDirectory` object representing child of current dirrectory. It is functionally close to `/` operator, but the difference is that `GetDirectory` always returns `IDirectory` while `/` could return `IFile`:
+
+```C#
+IDirectory dir = "C:/Projects";
+IDirectory myProject1 = dir.GetDirectory("MyProject");
+IDirectory myProject2 = dir/"MyProject";
+
+// myProject1 and myProject2 are the same directories
+```
+
+##### `GetFile(string name)` #####
+
+Gets a `IFile` object representing child file of current dirrectory. Just like `GetDirectory` it could be used instead of `/` operator:
+
+```C#
+IDirectory dir = "C:/Projects";
+IFile myProject1 = dir.GetFile("MyProject.csproj");
+IFile myProject2 = dir/"MyProject.csproj";
+
+// myProject1 and myProject2 are the same files
 ```
 
 **work on this page is on progress**
