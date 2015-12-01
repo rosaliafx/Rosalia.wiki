@@ -13,7 +13,7 @@ IDirectory src = "C:/Projects/MyProject/Src";
 IFile solutionFile = "C:/Projects/MyProject/Src/MyProject.sln";
 ```
 
-When you work with Rosalia's [[Workflow|Creating a Workflow]] you already have an instance of `IDirectory' that points to the work directory:
+When you work with Rosalia's [[Workflow|Creating a Workflow]] you already have an instance of `IDirectory` that points to the work directory:
 
 ```C#
 protected override void RegisterTasks()
