@@ -2,7 +2,7 @@ Working with files is a common task for a typical build script. That's why Rosal
 
 ### Basics ###
 
-Two classes, `IFile` and `IDirectory` forms the core or Rosalias' FS library. They intended to incapsulate information for a file or a directory respectively.
+Two classes, `IFile` and `IDirectory` forms the core or Rosalia's FS library. They intended to incapsulate information for a file or a directory respectively.
 
 #### Getting started ####
 
