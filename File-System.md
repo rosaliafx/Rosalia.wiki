@@ -26,3 +26,8 @@ as you can see, `IFile` and `IDirectory` could be accessed via "/" operator from
 IDirectory src = WorkDirectory/"Src";
 IFile solutionFile = src/"MyProject.sln";
 ```
+
+#### Typical File System operations ####
+
+Once you'v got an instance of `IFile` or `IDirectory`, you can use to archive your actual File-System-related tasks. 
+Both `IFile` and `IDirectory` classes have a set of methods for typical FS operations. Please see **[[IFile members|IFile]]** and **[[IDirectory members|IDirectory]]** for details.
