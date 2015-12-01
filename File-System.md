@@ -26,5 +26,3 @@ as you can see, `IFile` and `IDirectory` could be accessed via "/" operator from
 IDirectory src = WorkDirectory/"Src";
 IFile solutionFile = src/"MyProject.sln";
 ```
-
-**work on this page is on progress**
