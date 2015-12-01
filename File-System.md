@@ -4,27 +4,40 @@ Working with files is a common task for a typical build script. That's why Rosal
 
 Two classes, `IFile` and `IDirectory` forms the core or Rosalia's FS library. They intended to incapsulate information for a file or a directory respectively.
 
-#### Getting started ####
+#### Getting started with FS ####
 
-Both `IFile` and `IDirectory` could be instantiated by implicit conversion from string representing the path:
+The starting point is getting an instance of `IFile` or `IDirectory` that represents your File System. Both `IFile` and `IDirectory` could be instantiated by implicit conversion from string representing the path:
 
 ```C#
 IDirectory src = "C:/Projects/MyProject/Src";
 IFile solutionFile = "C:/Projects/MyProject/Src/MyProject.sln";
 ```
 
-but for a build script the WorkDirectory is usualy a root of all File System items:
+When you work with Rosalia's [[Workflow|Creating a Workflow]] you already have an instance of `IDirectory' that points to the work directory:
+
+```C#
+protected override void RegisterTasks()
+{
+    /*...*/
+    IDirectory workDirectory = this.WorkDirectory;
+    // work with work directory
+    /*...*/
+}
+```
+
+#### Traversing FS ####
+
+Once you have an instance of `IDirectory`, you can access child directories with `/` operator:
+
+```C#
+IDirectory src = WorkDirectory/"Src";
+```
+
+The same applies to files -- you can access a file from parent directory using `/` operator:
 
 ```C#
 IDirectory src = WorkDirectory/"Src";
 IFile solutionFile = WorkDirectory/"Src"/"MyProject.sln";
-```
-
-as you can see, `IFile` and `IDirectory` could be accessed via "/" operator from parent `IDirectory`:
-
-```C#
-IDirectory src = WorkDirectory/"Src";
-IFile solutionFile = src/"MyProject.sln";
 ```
 
 #### Typical File System operations ####
