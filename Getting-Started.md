@@ -4,7 +4,7 @@ Create a new Class Library project in your solution and name it [MySolytionName]
 ![](https://raw.githubusercontent.com/wiki/rosaliafx/Rosalia/images/getting-started-new-project.png)
 
 ##Step 2##
-Install Rosalia NuGet package to that project. Make sure to set Pre-Release option
+Install Rosalia NuGet package to that project. ~~Make sure to set Pre-Release option~~
 
 ```Shell
 PM> Install-Package Rosalia -Pre
