@@ -56,6 +56,16 @@ Gets parent directory object (`IDirectory`).
 
 Gets `IEnumerable` of `IDirectory` objects representing childs of current directory.
 
+##### `Files` #####
+
+Gets [[FileList]] containing children files of current directory. Note that the list will contain only **direct** child files, not files from subdirectories. If you need all files from subdirectories use [SearchFilesRecursively](/rosaliafx/Rosalia/wiki/FileSystem#SearchFilesRecursively) helper.
+
+```C#
+IDirectory artifacts = "C:/Projects/MyProject/Artifacts";
+
+artifacts.Files.DeleteAll();                    // will delete direct children files from Artifacts directory
+artifacts.SearchFilesRecursively().DeleteAll(); // will delete all files including subdirectories
+```
 ##### `EnsureExists()` #####
 
 Creates the directory if it does not exist.
