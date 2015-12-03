@@ -53,6 +53,13 @@ todo
 
 ### Extension Methods ###
 
-#### SearchFilesRecursively ####
+#### IFile Extensions ####
+
+##### `WriteStringToFile(string content)` #####
+##### `ReadAllText()` #####
+
+#### IDirectory Extensions ####
+
+##### `SearchFilesRecursively` #####
 
 todo
