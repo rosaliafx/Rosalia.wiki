@@ -52,6 +52,10 @@ string dirName = artifacts.Name; // "Artifacts"
 
 Gets parent directory object (`IDirectory`).
 
+##### `Directories` #####
+
+Gets `IEnumerable` of `IDirectory` objects representing childs of current directory.
+
 ##### `EnsureExists()` #####
 
 Creates the directory if it does not exist.
