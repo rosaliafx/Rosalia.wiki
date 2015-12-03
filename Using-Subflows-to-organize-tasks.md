@@ -145,7 +145,7 @@ public class DefaultWorkflow : Workflow
             "baz",
             from parent1Value in parent1
             from parent2Value in parent2
-            select new Baz(parent1Value, parent2Value).AsTask());
+            select new Baz(parent1Value, parent2Value).AsSubflow());
     }
 }
 ```
@@ -168,13 +168,13 @@ public class DefaultWorkflow : Workflow
             "baz",
             from parent1Value in parent1
             from parent2Value in parent2
-            select new Baz(parent1Value, parent2Value).AsTask());
+            select new Baz(parent1Value, parent2Value).AsSubflow());
 
         var bazTasks2 = Task(
             "baz",
             from parent3Value in parent3
             from parent4Value in parent4
-            select new Baz(parent3Value, parent4Value).AsTask());
+            select new Baz(parent3Value, parent4Value).AsSubflow());
     }
 }
 ```
