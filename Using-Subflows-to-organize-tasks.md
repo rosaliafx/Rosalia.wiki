@@ -191,7 +191,8 @@ Task(
                 
     from data in initTask
     from version in formatVersionTask
-    select new CreateInstallationPackages(data, version).AsSubflow(), // make sure AsSubflow() is called
+    // make sure AsSubflow() is called
+    select new CreateInstallationPackages(data, version).AsSubflow(), 
 
     Default(),
     DependsOn(buildSolution));
