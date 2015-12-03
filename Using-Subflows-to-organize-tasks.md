@@ -180,3 +180,20 @@ public class DefaultWorkflow : Workflow
 ```
 
 In this way we reused tasks from `Baz` subflow providing different input parameters.
+
+### Subflows and LINQ ###
+
+If your subflow [[depends on previous tasks|Share state accross tasks]] and you have to use [LINQ comprehensions syntax](/rosaliafx/Rosalia/wiki/Share-state-accross-tasks#a-note-aboute-linq), it is necessary to use `AsSubflow()` extension to tell compiler that your object is a subflow and not `ITaskResult<Subflow>`:
+
+```C#
+Task(
+    "Generate installation packages",
+                
+    from data in initTask
+    from version in formatVersionTask
+    select new CreateInstallationPackages(data, version).AsSubflow(), // make sure AsSubflow() is called
+
+    Default(),
+    DependsOn(buildSolution));
+```
+
