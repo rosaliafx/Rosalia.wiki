@@ -75,6 +75,14 @@ string content = myfile.ReadAllText(); // "Hello World"
 
 #### IDirectory Extensions ####
 
-##### `SearchFilesRecursively` #####
+##### `SearchFilesRecursively()` #####
+
+todo
+
+##### `Closest(Predicate<IDirectory> predicate)` #####
+
+todo
+
+##### `GetParentsChain()` #####
 
 todo
