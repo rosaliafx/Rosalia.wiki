@@ -50,3 +50,9 @@ Both `IFile` and `IDirectory` classes have a set of methods for typical FS opera
 todo
 
 [[FileList details|FileList]]
+
+### Extension Methods ###
+
+#### SearchFilesRecursively ####
+
+todo
