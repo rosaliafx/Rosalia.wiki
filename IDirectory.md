@@ -58,7 +58,7 @@ Gets `IEnumerable` of `IDirectory` objects representing childs of current direct
 
 ##### `Files` #####
 
-Gets [[FileList]] containing children files of current directory. Note that the list will contain only **direct** child files, not files from subdirectories. If you need all files from subdirectories use [SearchFilesRecursively](/rosaliafx/Rosalia/wiki/File-System#SearchFilesRecursively) helper.
+Gets [[FileList]] containing children files of current directory. Note that the list will contain only **direct** child files, not files from subdirectories. If you need all files from subdirectories use [SearchFilesRecursively](/rosaliafx/Rosalia/wiki/File-System#searchfilesrecursively) helper.
 
 ```C#
 IDirectory artifacts = "C:/Projects/MyProject/Artifacts";
