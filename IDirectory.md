@@ -63,8 +63,11 @@ Gets [[FileList]] containing children files of current directory. Note that the 
 ```C#
 IDirectory artifacts = "C:/Projects/MyProject/Artifacts";
 
-artifacts.Files.DeleteAll();                    // will delete direct children files from Artifacts directory
-artifacts.SearchFilesRecursively().DeleteAll(); // will delete all files including subdirectories
+artifacts.Files.DeleteAll();                    // will delete direct children 
+                                                // files from Artifacts directory
+
+artifacts.SearchFilesRecursively().DeleteAll(); // will delete all files including 
+                                                // subdirectories
 ```
 ##### `EnsureExists()` #####
 
