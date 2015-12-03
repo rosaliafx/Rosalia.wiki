@@ -57,11 +57,21 @@ todo
 
 ##### `WriteStringToFile(string content)` #####
 
-todo
+Writes string to file.
+
+```C#
+IFile myfile = "C:/Data/myfile.txt";
+myfile.WriteStringToFile("Hello World!");
+```
 
 ##### `ReadAllText()` #####
 
-todo
+Reads string content from file.
+
+```C#
+IFile myfile = "C:/Data/myfile.txt";
+string content = myfile.ReadAllText(); // "Hello World"
+```
 
 #### IDirectory Extensions ####
 
