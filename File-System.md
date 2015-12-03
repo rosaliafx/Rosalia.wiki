@@ -56,7 +56,12 @@ todo
 #### IFile Extensions ####
 
 ##### `WriteStringToFile(string content)` #####
+
+todo
+
 ##### `ReadAllText()` #####
+
+todo
 
 #### IDirectory Extensions ####
 
