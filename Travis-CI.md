@@ -26,3 +26,14 @@ script:
   - export EnableNuGetPackageRestore="true"
   - mono PATH_TO_NUGET install Rosalia -ExcludeVersion
 ```
+
+The final step would be running rosalia build:
+
+```yml
+language: csharp
+  
+script:
+  - export EnableNuGetPackageRestore="true"
+  - mono PATH_TO_NUGET install Rosalia -ExcludeVersion
+  - mono Rosalia/tools/Rosalia.exe /workDirectory=YOUR_WORK_DIRECTORY YOUR_BUILD_CSPRJ_PATH 
+```
