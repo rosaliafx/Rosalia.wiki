@@ -1,0 +1,20 @@
+This article describes how to setup a build process with Rosalia and [Travis CI](//travis-ci.org). The article mainly concentrated on composing .travis.yml file consumed by Travis, if you do not know what it is, go to [Getting Started](https://docs.travis-ci.com/user/getting-started/) section of Travis docs.
+
+We start with declaring C# as a target build language:
+
+```yml
+language: csharp
+```
+
+This will force Travis to install Mono before running actual build.
+
+Next step would be obtaining Rosalia.exe CLI as a step of script. We probably already have NuGet tool within the source control (or installed in the system), so we can just force Rosalia package installation:
+
+```yml
+language: csharp
+  
+script:
+  - mono src/.nuget/NuGet.exe install Rosalia -ExcludeVersion
+```
+
+Note we use `-ExcludeVersion` that makes the path Rosalia.exe independent of package version.
