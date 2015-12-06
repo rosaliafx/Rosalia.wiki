@@ -40,6 +40,13 @@ IDirectory src = WorkDirectory/"Src";
 IFile solutionFile = WorkDirectory/"Src"/"MyProject.sln";
 ```
 
+`/` operator is a handy equivalent of `Path.Combine` and it's preferred to use this operator instead of hard-coding a separator character ('/' or '\'):
+
+```C#
+IFile solutionFile = WorkDirectory/"Src"/"MyProject.sln"; // Good
+IFile solutionFile = WorkDirectory/"Src/MyProject.sln"; // Bad
+```
+
 #### Typical File System operations ####
 
 Once you've got an instance of `IFile` or `IDirectory`, you can use it to achieve your actual File-System-related tasks. 
