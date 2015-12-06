@@ -14,7 +14,7 @@ Next step would be obtaining Rosalia.exe CLI as a step of script. We probably al
 language: csharp
   
 script:
-  - mono src/.nuget/NuGet.exe install Rosalia -ExcludeVersion
+  - mono PATH_TO_NUGET install Rosalia -ExcludeVersion
 ```
 
 Note we use `-ExcludeVersion` that makes the path Rosalia.exe independent of package version. We might also need to enable auto-package restore feature of NuGet:
@@ -24,5 +24,5 @@ language: csharp
   
 script:
   - export EnableNuGetPackageRestore="true"
-  - mono src/.nuget/NuGet.exe install Rosalia -ExcludeVersion
+  - mono PATH_TO_NUGET install Rosalia -ExcludeVersion
 ```
