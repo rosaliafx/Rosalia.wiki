@@ -17,4 +17,12 @@ script:
   - mono src/.nuget/NuGet.exe install Rosalia -ExcludeVersion
 ```
 
-Note we use `-ExcludeVersion` that makes the path Rosalia.exe independent of package version.
+Note we use `-ExcludeVersion` that makes the path Rosalia.exe independent of package version. We might also need to enable auto-package restore feature of NuGet:
+
+```yml
+language: csharp
+  
+script:
+  - export EnableNuGetPackageRestore="true"
+  - mono src/.nuget/NuGet.exe install Rosalia -ExcludeVersion
+```
