@@ -53,3 +53,5 @@ script:
   - mono src/.nuget/NuGet.exe install Rosalia -ExcludeVersion -Prerelease
   - mono Rosalia/tools/Rosalia.exe /workDirectory=src "CrystalQuartz.Build/CrystalQuartz.Build.csproj" 
 ```
+
+and result of this build: [![Build Status](https://travis-ci.org/guryanovev/CrystalQuartz.svg?branch=master)](https://travis-ci.org/guryanovev/CrystalQuartz)
