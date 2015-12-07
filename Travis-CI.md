@@ -37,3 +37,19 @@ script:
   - mono PATH_TO_NUGET install Rosalia -ExcludeVersion
   - mono Rosalia/tools/Rosalia.exe /workDirectory=YOUR_WORK_DIRECTORY YOUR_BUILD_CSPRJ_PATH 
 ```
+
+##### Working Example #####
+
+Here is working Rosalia build file example from [CrystalQuartz project](https://github.com/guryanovev/CrystalQuartz):
+
+```yml
+language: csharp
+
+install:
+  npm i -g typescript
+  
+script:
+  - export EnableNuGetPackageRestore="true"
+  - mono src/.nuget/NuGet.exe install Rosalia -ExcludeVersion -Prerelease
+  - mono Rosalia/tools/Rosalia.exe /workDirectory=src "CrystalQuartz.Build/CrystalQuartz.Build.csproj" 
+```
