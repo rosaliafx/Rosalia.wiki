@@ -1,6 +1,3 @@
-> work on documentation
-> is currently in progress
-
 * [[Home]]
 * [[Getting Started|Getting-Started]]
 
