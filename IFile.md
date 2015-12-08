@@ -1,4 +1,6 @@
-`IFile` class members
+`IFile` is a class representing single file. It contains properties and methods to perform typical files-related tasks.
+
+#### `IFile` class members ####
 
 ##### `AbsolutePath` #####
 
