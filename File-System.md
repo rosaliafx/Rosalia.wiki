@@ -88,7 +88,7 @@ todo
 
 ##### `GetParentsChain()` #####
 
-Returns an `IEnumerable<IDirectory>` that contains a directory itself and all it's parents up to the tree. It might be useful if you are searching for a particular parent directory.
+Returns an `IEnumerable<IDirectory>` that contains the directory itself and all it's parents up to the tree. It might be useful if you are searching for a particular parent directory.
 
 ```C#
 IDirectory dir = "C:/A/B/C";
