@@ -86,10 +86,20 @@ string content = myfile.ReadAllText(); // "Hello World"
 
 todo
 
-##### `Closest(Predicate<IDirectory> predicate)` #####
-
-todo
-
 ##### `GetParentsChain()` #####
 
-todo
+Returns an `IEnumerable<IDirectory>` that contains a directory itself and all it's parents up to the tree. It might be useful if you are searching for a particular parent directory.
+
+```C#
+IDirectory dir = "C:/A/B/C";
+IDirectory[] parents = dir.GetParentsChain().ToArray(); // ["C:/A/B/C", "C:/A/B", "C:/A", "C:/"]
+```
+
+##### `Closest(Predicate<IDirectory> predicate)` #####
+
+Returns a closest directory (from `GetParentsChain()` list) that matches provided condition.
+
+```C#
+IDirectory dir = "C:/Projects/MyProject/Src/Web/bin/Debug";
+IDirectory src = dir.Closest(d => d.Name == "Src"); // "C:/Projects/MyProject/Src"
+```
