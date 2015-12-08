@@ -17,6 +17,7 @@
 * [[Continuous Integration]]
   * [[Travis CI]]
   * [[Team City]]
+  * [[AppVeyor]]
 
 **API**
 * [[File System]]
