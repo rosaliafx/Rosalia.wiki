@@ -10,6 +10,7 @@
 * [[Using Subflows to organize tasks]]
 * [[Tasks Preconditions]]
 * [[Recovering failure results]]
+* [[Declaring dynamic tasks]]
 
 **Running Tasks**
 * [Rosalia.exe command line](https://github.com/rosaliafx/Rosalia/wiki/Rosalia.exe-command-line-reference)
