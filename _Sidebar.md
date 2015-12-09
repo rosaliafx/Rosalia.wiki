@@ -11,6 +11,7 @@
 * [[Tasks Preconditions]]
 * [[Recovering failure results]]
 * [[Declaring dynamic tasks]]
+* [[Creating Custom Tasks]]
 
 **Running Tasks**
 * [Rosalia.exe command line](https://github.com/rosaliafx/Rosalia/wiki/Rosalia.exe-command-line-reference)
