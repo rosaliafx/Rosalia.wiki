@@ -54,9 +54,7 @@ Both `IFile` and `IDirectory` classes have a set of methods for typical FS opera
 
 ### FileList ###
 
-todo
-
-[[FileList details|FileList]]
+While `IFile` and `IDirectory` classes form the basis to work with FS, there is one more important class called [[FileSystem]]. This class holds not only the list of files but the base directory that could be used to build relative path for recursive operations. See [[FileList]] for details.
 
 ### Extension Methods ###
 
