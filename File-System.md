@@ -84,7 +84,7 @@ string content = myfile.ReadAllText(); // "Hello World"
 
 ##### `SearchFilesRecursively()` #####
 
-todo
+Returns [[FileList]] that contains all files within the directory (including subdirectories). This method is used when you want to do recursive operations with files (copy a directory, zip it all pack to NuGet package etc). See [[FileList]] for details.
 
 ##### `GetParentsChain()` #####
 
