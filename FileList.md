@@ -27,4 +27,12 @@ FileList files = src.SearchFilesRecursively();
 // files contain all children files including subdirectories
 ```
 
+### Filtering Files ###
+
+todo
+
+### FileList Members ###
+
+todo
+
 **2015-12-11 - Page is under development :smile:**
