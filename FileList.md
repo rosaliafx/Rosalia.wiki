@@ -23,7 +23,8 @@ The second way is using `SearchFilesRecursively()` extension method. This metod 
 
 ```C#
 IDirectory src = "C:/Projects/MyProject/Src";
-FileList files = src.SearchFilesRecursively(); // files contain all children files including subdirectories
+FileList files = src.SearchFilesRecursively(); 
+// files contain all children files including subdirectories
 ```
 
-**2015-12-10 - Page is under development :smile:**
+**2015-12-11 - Page is under development :smile:**
