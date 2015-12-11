@@ -29,10 +29,20 @@ FileList files = src.SearchFilesRecursively();
 
 ### Filtering Files ###
 
-todo
+`FileList` has a number of method to include or exclude files from the list:
 
-### FileList Members ###
+```C#
+IDirectory src = "C:/Projects/MyProject/Src";
+FileList allBinaries = src
+    .SearchFilesRecursively()
+    .IncludeByExtension("dll"); 
+```
 
-todo
+### FileList Operations ###
+
+Method        | Description
+--------------|----------------------------------------------
+`DeleteAll()`   | Removes all files
+CopyAllTo()   | Copies all files to directory as a flat list
 
 **2015-12-11 - Page is under development :smile:**
