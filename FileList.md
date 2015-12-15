@@ -40,9 +40,14 @@ FileList allBinaries = src
 
 ### FileList Operations ###
 
-Method        | Description
---------------|----------------------------------------------
-`DeleteAll()`   | Removes all files
-CopyAllTo()   | Copies all files to directory as a flat list
+#### `DeleteAll()` ####
 
-**2015-12-11 - Page is under development :smile:**
+Removes all files
+
+#### `CopyAllTo(IDirectory directpry)` ####
+
+Copies all files to directory as a flat list
+
+#### `CopyRelativelyTo(IDirectory directory)` ####
+
+Copies all files to provided directory preserving all subdirectories from relative path.
