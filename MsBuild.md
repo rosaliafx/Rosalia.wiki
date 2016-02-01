@@ -1,0 +1,38 @@
+MsBuild package has a single task `MsBuildTask` that runs MsBuild.exe.
+
+NuGet install:
+
+```Shell
+PM> Install-Package Rosalia.TaskLib.MsBuild
+```
+
+### Task: MsBuildTask ###
+
+Calls MsBuild.exe executable with provided arguments. Rosalia allows you to configure MsBuild project file and switches (see [MsBuild command line reference](https://msdn.microsoft.com/en-us/library/ms164311.aspx) for details).
+
+<table>
+    <tr>
+        <td><b>Input</b></td>
+        <td>Project file (.sln, .csproj etc), MsBuild switches</td>
+    </tr>
+    <tr>
+        <td><b>Output</b></td>
+        <td>none</td>
+    </tr>
+</table>
+
+##### Example #####
+
+```C#
+ITaskFuture<Nothing> buildSingleProject = Task(
+    "BuildMyProject",
+    new MsBuildTask
+    {
+       ProjectFile = Src/"MyProject"/"MyProject.csproj",
+       Switches =
+       {
+           MsBuildSwitch.Configuration("Debug"),
+           MsBuildSwitch.VerbosityMinimal()
+       }
+    });
+```
