@@ -36,3 +36,7 @@ ITaskFuture<Nothing> buildSingleProject = Task(
        }
     });
 ```
+
+#### XBuild (running on mono) ####
+
+Rosalia calls `xbuild` instead of `MsBuild.exe` when the build runs on mono.
