@@ -34,6 +34,7 @@
 * [[Git]]
 * [[MsBuild]]
 * [[NuGet]]
+  *  [[GenerateNuGetSpecTask]]
 * [[Standard]]
 * [[Svn]]
 
