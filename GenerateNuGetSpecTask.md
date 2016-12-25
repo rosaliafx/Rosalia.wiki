@@ -1,0 +1,1 @@
+Generates PACKAGE_NAME.nuspec file according to the spec (https://docs.nuget.org/ndocs/schema/nuspec).
