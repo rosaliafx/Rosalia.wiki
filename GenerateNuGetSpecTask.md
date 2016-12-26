@@ -16,7 +16,7 @@ Generates .nuspec file according to the [NuGet spec](https://docs.nuget.org/ndoc
 ```C#
 ITaskFuture<Nothing> generateNuSpec = Task(
     "GenerateNuSpec",
-    new GenerateNuGetSpecTask(data.NuSpecRosalia)
+    new GenerateNuGetSpecTask(root/"Artifacts"/"MyPackage.nuspec")
         .Id("MyPackage")
         .Description("My package description")
         .WithFile("C:\\MyPachakeTool.exe", "tools")
