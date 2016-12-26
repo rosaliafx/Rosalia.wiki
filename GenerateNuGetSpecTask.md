@@ -33,6 +33,30 @@ IFile nuspec = root/"Artifacts"/"MyPackage.nuspec";
 
 ITaskFuture<Nothing> generateNuSpec = Task(
     "GenerateNuSpec",
-    new GenerateNuGetSpecTask(nucpec))
+    new GenerateNuGetSpecTask(nucpec));
 ```
 
+## Package Metadata ##
+
+Package metadata properties could be set using fluent interface methods:
+
+```C#
+ITaskFuture<Nothing> generateNuSpec = Task(
+    "GenerateNuSpec",
+    new GenerateNuGetSpecTask(nucpec)
+        .Id("MyPackageID")
+        .Version("1.0.0.0")
+        .Title("My package")
+        .Authors("Author1", "Author2"),
+        .Owners("Owner1", "Owner2")
+        .Description("My package description")
+        .ReleaseNotes("My package release notes")
+        .Summary("My package summary")
+        .Language("LACALE_ID") // string or System.Globalization.CultureInfo
+        .ProjectUrl("http://example.com")
+        .IconUrl("http://example.com")
+        .LicenseUrl("http://example.com")
+        .Copyright("text")
+        .RequireLicenseAcceptance(true)
+        .Tags("dotNet", "performance"));
+```
