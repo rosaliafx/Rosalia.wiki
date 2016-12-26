@@ -19,7 +19,7 @@ ITaskFuture<Nothing> generateNuSpec = Task(
     new GenerateNuGetSpecTask(root/"Artifacts"/"MyPackage.nuspec") // output path
         .Id("MyPackage")                                           // package ID
         .Description("My package description")
-        .WithFile("C:\\MyPachakeTool.exe", "tools")                // adding single file
-        .WithFiles(GetContentFiles(), "content")                   // adding multiple files
+        .WithFile("C:\\MyPachakeTool.exe", "tools")            // adding single file
+        .WithFiles(GetContentFiles(), "content")               // adding multiple files
         .WithDependency("Foo.Dependency", "1.0.0.0");
 ```
