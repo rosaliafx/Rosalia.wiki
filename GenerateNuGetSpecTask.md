@@ -16,10 +16,10 @@ Generates .nuspec file according to the [NuGet spec](https://docs.nuget.org/ndoc
 ```C#
 ITaskFuture<Nothing> generateNuSpec = Task(
     "GenerateNuSpec",
-    new GenerateNuGetSpecTask(root/"Artifacts"/"MyPackage.nuspec")
-        .Id("MyPackage")
+    new GenerateNuGetSpecTask(root/"Artifacts"/"MyPackage.nuspec") // output path
+        .Id("MyPackage")                                           // package ID
         .Description("My package description")
-        .WithFile("C:\\MyPachakeTool.exe", "tools")
-        .WithFiles("C:\\MyPackageReadme.txt", "content")
+        .WithFile("C:\\MyPachakeTool.exe", "tools")                // adding single file
+        .WithFiles(GetContentFiles(), "content")                   // adding multiple files
         .WithDependency("Foo.Dependency", "1.0.0.0");
 ```
