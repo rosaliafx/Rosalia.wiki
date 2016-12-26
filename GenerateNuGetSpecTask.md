@@ -21,5 +21,18 @@ ITaskFuture<Nothing> generateNuSpec = Task(
         .Description("My package description")
         .WithFile("C:\\MyPachakeTool.exe", "tools")            // adding single file
         .WithFiles(GetContentFiles(), "content")               // adding multiple files
-        .WithDependency("Foo.Dependency", "1.0.0.0");
+        .WithDependency("Foo.Dependency", "1.0.0.0"));
 ```
+
+## Output path ##
+
+Output [[IFile]] instance is passed as a required constructor argument:
+
+```C#
+IFile nuspec = root/"Artifacts"/"MyPackage.nuspec";
+
+ITaskFuture<Nothing> generateNuSpec = Task(
+    "GenerateNuSpec",
+    new GenerateNuGetSpecTask(nucpec))
+```
+
