@@ -18,7 +18,7 @@ var fooTask = Task(
     new MyTask().WithPrecondition(predicate, defaultValue));
 ```
 
-Preconditions are often used with properties passed to the workflow. For example, extracting version number from source control is not necessary if the `Version` is already provided from the outside:
+Preconditions are often used with [properties passed to the workflow](//github.com/rosaliafx/Rosalia/wiki/Passing-Properties-to-Workflow). For example, extracting version number from source control is not necessary if the `Version` is already provided from the outside:
 
 ```C#
 public string Version { get; set; } // passed from Rosalia CLI
