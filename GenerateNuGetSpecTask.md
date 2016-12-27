@@ -60,3 +60,44 @@ ITaskFuture<Nothing> generateNuSpec = Task(
         .RequireLicenseAcceptance(true)
         .Tags("dotNet", "performance"));
 ```
+
+## Package Dependencies ##
+
+There are two options for setting dependencies:
+
+* configure it manually or
+* read it from a specific project (packages.config) file.
+
+Manual configuration:
+
+```C#
+ITaskFuture<Nothing> generateNuSpec = Task(
+    "GenerateNuSpec",
+    new GenerateNuGetSpecTask(nucpec)
+        .WithDependency(
+            "Common.Logging", // dependency ID
+            "3.2.0.0",        // dependency version (optional)
+            "net45"));        // frameworkVersion (optional)
+```
+
+Reading from a project's packages.config file:
+
+```C#
+IFile packagesConfig = root/"Src"/"MyProject"/"packages.config";
+
+ITaskFuture<Nothing> generateNuSpec = Task(
+    "GenerateNuSpec",
+    new GenerateNuGetSpecTask(nucpec)
+        .WithDependenciesFromPackagesConfig(packagesConfig);
+```
+
+or from project directory:
+
+```C#
+IDirectory projectDir = root/"Src"/"MyProject";
+
+ITaskFuture<Nothing> generateNuSpec = Task(
+    "GenerateNuSpec",
+    new GenerateNuGetSpecTask(nucpec)
+        .WithDependenciesFromPackagesConfig(projectDir);
+```
