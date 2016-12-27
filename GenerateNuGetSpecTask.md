@@ -52,7 +52,7 @@ ITaskFuture<Nothing> generateNuSpec = Task(
         .Description("My package description")
         .ReleaseNotes("My package release notes")
         .Summary("My package summary")
-        .Language("LACALE_ID") // string or System.Globalization.CultureInfo
+        .Language("LOCALE_ID") // string or System.Globalization.CultureInfo
         .ProjectUrl("http://example.com")
         .IconUrl("http://example.com")
         .LicenseUrl("http://example.com")
